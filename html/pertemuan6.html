@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pertemuan 6 - Sistem Pendukung Keputusan">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+    <title>Pertemuan 6 - Sistem Pendukung Keputusan</title>
+    
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/navigation.css">
+    <link rel="stylesheet" href="./css/cards.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+</head>
+
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">SIM Learning</a>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="index.html#materi">Materi</a></li>
+                <li><a href="index.html#tentang">Tentang</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header>
+        <h1>Pertemuan 6</h1>
+        <p>Sistem Pendukung Keputusan (Decision Support System)</p>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Beranda</a>
+                <span>›</span>
+                <span>Pertemuan 6</span>
+            </div>
+
+            <div class="content-section">
+                <h2>Sistem Pendukung Keputusan (DSS)</h2>
+                
+                <div class="highlight-box">
+                    <h4>Tujuan Pembelajaran</h4>
+                    <ul>
+                        <li>Memahami konsep dan karakteristik Decision Support System</li>
+                        <li>Menjelaskan komponen-komponen DSS</li>
+                        <li>Mengidentifikasi model pengambilan keputusan</li>
+                        <li>Memahami aplikasi DSS dalam berbagai bidang</li>
+                    </ul>
+                </div>
+
+                <h3>1. Pengertian Decision Support System (DSS)</h3>
+                <p>
+                    Decision Support System (DSS) adalah sistem informasi interaktif berbasis komputer yang membantu 
+                    pengambil keputusan dalam menggunakan data dan model untuk memecahkan masalah semi-terstruktur 
+                    dan tidak terstruktur. DSS tidak mengambil keputusan, tetapi menyediakan informasi dan tools 
+                    untuk membantu manusia membuat keputusan yang lebih baik.
+                </p>
+                <p>
+                    Menurut Turban, DSS adalah sistem berbasis komputer yang terdiri dari komponen-komponen seperti 
+                    sistem bahasa (language), sistem pengetahuan (knowledge), dan sistem pemrosesan masalah (problem 
+                    processing) yang saling berinteraksi untuk mendukung pengambilan keputusan.
+                </p>
+
+                <h3>2. Karakteristik DSS</h3>
+                <ul>
+                    <li>
+                        <strong>Interaktif:</strong> Pengguna dapat berinteraksi langsung dengan sistem untuk 
+                        mengeksplorasi berbagai skenario dan alternatif
+                    </li>
+                    <li>
+                        <strong>Fleksibel:</strong> Dapat disesuaikan dengan kebutuhan spesifik pengguna dan 
+                        perubahan kondisi
+                    </li>
+                    <li>
+                        <strong>User-Friendly:</strong> Interface yang mudah digunakan, tidak memerlukan keahlian 
+                        teknis yang tinggi
+                    </li>
+                    <li>
+                        <strong>Mendukung Semua Fase Pengambilan Keputusan:</strong> Dari identifikasi masalah 
+                        hingga implementasi solusi
+                    </li>
+                    <li>
+                        <strong>Menggunakan Model dan Analisis:</strong> Memanfaatkan model matematika, statistik, 
+                        dan analitis
+                    </li>
+                    <li>
+                        <strong>Akses Data yang Luas:</strong> Dapat mengakses berbagai sumber data internal dan eksternal
+                    </li>
+                </ul>
+
+                <h3>3. Komponen DSS</h3>
+                <h4>a. Database Management System (DBMS)</h4>
+                <p>
+                    Komponen yang menyimpan dan mengelola data yang relevan untuk pengambilan keputusan. Database 
+                    DSS dapat mencakup:
+                </p>
+                <ul>
+                    <li>Data internal dari sistem operasional organisasi</li>
+                    <li>Data eksternal dari sumber seperti pasar, kompetitor, ekonomi</li>
+                    <li>Data historis untuk analisis tren</li>
+                    <li>Data pribadi pengguna untuk preferensi dan kustomisasi</li>
+                </ul>
+
+                <h4>b. Model Management System (MMS)</h4>
+                <p>
+                    Komponen yang menyediakan dan mengelola model-model analitis untuk pemrosesan data. Jenis model 
+                    yang digunakan:
+                </p>
+                <ul>
+                    <li><strong>Model Strategis:</strong> Untuk perencanaan jangka panjang</li>
+                    <li><strong>Model Taktis:</strong> Untuk alokasi sumber daya</li>
+                    <li><strong>Model Operasional:</strong> Untuk operasi harian</li>
+                    <li><strong>Model Statistik:</strong> Untuk analisis data dan forecasting</li>
+                    <li><strong>Model Optimasi:</strong> Untuk menemukan solusi terbaik</li>
+                    <li><strong>Model Simulasi:</strong> Untuk analisis "what-if"</li>
+                </ul>
+
+                <h4>c. User Interface (Dialog Management)</h4>
+                <p>
+                    Komponen yang memfasilitasi interaksi antara pengguna dan sistem. Fitur interface yang baik:
+                </p>
+                <ul>
+                    <li>Visualisasi data yang jelas (grafik, chart, dashboard)</li>
+                    <li>Input yang mudah dan intuitif</li>
+                    <li>Navigasi yang sederhana</li>
+                    <li>Feedback yang informatif</li>
+                    <li>Help dan dokumentasi yang memadai</li>
+                </ul>
+
+                <h4>d. Knowledge Base</h4>
+                <p>
+                    Komponen opsional yang menyimpan pengetahuan domain, aturan bisnis, dan best practices untuk 
+                    meningkatkan kualitas keputusan.
+                </p>
+
+                <h3>4. Jenis-jenis Keputusan</h3>
+                <h4>a. Keputusan Terstruktur (Structured Decisions)</h4>
+                <p>
+                    Keputusan yang repetitif, rutin, dan memiliki prosedur yang jelas. Contoh: persetujuan kredit 
+                    berdasarkan credit score, penentuan diskon berdasarkan volume pembelian.
+                </p>
+
+                <h4>b. Keputusan Semi-terstruktur (Semi-structured Decisions)</h4>
+                <p>
+                    Keputusan yang sebagian dapat diprogram tetapi memerlukan judgment manusia. Contoh: perencanaan 
+                    produksi, penjadwalan proyek, evaluasi kinerja karyawan.
+                </p>
+
+                <h4>c. Keputusan Tidak Terstruktur (Unstructured Decisions)</h4>
+                <p>
+                    Keputusan yang unik, tidak repetitif, dan memerlukan intuisi serta pengalaman. Contoh: merger 
+                    dan akuisisi, peluncuran produk baru, strategi pemasaran.
+                </p>
+
+                <h3>5. Proses Pengambilan Keputusan</h3>
+                <p>
+                    Model pengambilan keputusan Simon terdiri dari empat fase:
+                </p>
+                <ul>
+                    <li>
+                        <strong>Intelligence (Identifikasi):</strong> Mengidentifikasi masalah atau peluang yang 
+                        memerlukan keputusan. DSS membantu dengan monitoring dan scanning lingkungan.
+                    </li>
+                    <li>
+                        <strong>Design (Perancangan):</strong> Mengembangkan alternatif solusi. DSS menyediakan 
+                        model untuk mengeksplorasi berbagai opsi.
+                    </li>
+                    <li>
+                        <strong>Choice (Pemilihan):</strong> Memilih alternatif terbaik. DSS membantu mengevaluasi 
+                        dan membandingkan alternatif.
+                    </li>
+                    <li>
+                        <strong>Implementation (Implementasi):</strong> Menerapkan keputusan yang dipilih. DSS 
+                        dapat membantu monitoring implementasi.
+                    </li>
+                </ul>
+
+                <h3>6. Jenis-jenis DSS</h3>
+                <h4>a. Model-driven DSS</h4>
+                <p>
+                    DSS yang menekankan pada penggunaan model matematika dan analitis. Contoh: sistem optimasi 
+                    produksi, sistem perencanaan keuangan.
+                </p>
+
+                <h4>b. Data-driven DSS</h4>
+                <p>
+                    DSS yang fokus pada akses dan manipulasi data. Contoh: data warehouse, OLAP (Online Analytical 
+                    Processing), business intelligence tools.
+                </p>
+
+                <h4>c. Knowledge-driven DSS</h4>
+                <p>
+                    DSS yang menggunakan knowledge base dan inference engine. Contoh: expert systems, recommendation 
+                    systems.
+                </p>
+
+                <h4>d. Document-driven DSS</h4>
+                <p>
+                    DSS yang mengelola dan menganalisis dokumen. Contoh: document management systems, text mining tools.
+                </p>
+
+                <h4>e. Communication-driven DSS</h4>
+                <p>
+                    DSS yang mendukung kolaborasi tim dalam pengambilan keputusan. Contoh: group decision support 
+                    systems, video conferencing systems.
+                </p>
+
+                <h3>7. Aplikasi DSS dalam Berbagai Bidang</h3>
+                <h4>Keuangan dan Perbankan:</h4>
+                <ul>
+                    <li>Analisis investasi dan portfolio management</li>
+                    <li>Credit scoring dan loan approval</li>
+                    <li>Risk assessment dan fraud detection</li>
+                    <li>Financial forecasting dan budgeting</li>
+                </ul>
+
+                <h4>Manufaktur:</h4>
+                <ul>
+                    <li>Production planning dan scheduling</li>
+                    <li>Inventory optimization</li>
+                    <li>Quality control</li>
+                    <li>Supply chain management</li>
+                </ul>
+
+                <h4>Pemasaran:</h4>
+                <ul>
+                    <li>Market segmentation dan targeting</li>
+                    <li>Pricing optimization</li>
+                    <li>Campaign effectiveness analysis</li>
+                    <li>Customer lifetime value prediction</li>
+                </ul>
+
+                <h4>Kesehatan:</h4>
+                <ul>
+                    <li>Diagnosis medis</li>
+                    <li>Treatment planning</li>
+                    <li>Resource allocation di rumah sakit</li>
+                    <li>Epidemic prediction dan management</li>
+                </ul>
+
+                <h3>8. Manfaat DSS</h3>
+                <ul>
+                    <li>Meningkatkan kualitas keputusan dengan menyediakan informasi yang relevan</li>
+                    <li>Mempercepat proses pengambilan keputusan</li>
+                    <li>Meningkatkan efektivitas manajerial</li>
+                    <li>Memfasilitasi komunikasi dan kolaborasi</li>
+                    <li>Mengurangi biaya melalui optimasi</li>
+                    <li>Meningkatkan kepuasan pelanggan</li>
+                    <li>Memberikan keunggulan kompetitif</li>
+                </ul>
+
+                <h3>9. Tantangan dalam Implementasi DSS</h3>
+                <ul>
+                    <li>Kompleksitas dalam desain dan development</li>
+                    <li>Biaya implementasi yang tinggi</li>
+                    <li>Kebutuhan data yang berkualitas tinggi</li>
+                    <li>Resistensi dari pengguna yang terbiasa dengan cara lama</li>
+                    <li>Kesulitan dalam mengukur ROI (Return on Investment)</li>
+                    <li>Kebutuhan pelatihan yang intensif</li>
+                    <li>Pemeliharaan dan update yang berkelanjutan</li>
+                </ul>
+
+                <h3>10. Tren DSS Modern</h3>
+                <ul>
+                    <li>
+                        <strong>Big Data Analytics:</strong> Menganalisis volume data yang sangat besar untuk 
+                        insight yang lebih dalam
+                    </li>
+                    <li>
+                        <strong>Artificial Intelligence dan Machine Learning:</strong> Predictive analytics dan 
+                        automated decision-making
+                    </li>
+                    <li>
+                        <strong>Real-time DSS:</strong> Analisis dan keputusan real-time untuk respons yang cepat
+                    </li>
+                    <li>
+                        <strong>Mobile DSS:</strong> Akses DSS melalui perangkat mobile untuk fleksibilitas
+                    </li>
+                    <li>
+                        <strong>Cloud-based DSS:</strong> DSS yang dihosting di cloud untuk skalabilitas dan aksesibilitas
+                    </li>
+                    <li>
+                        <strong>Visual Analytics:</strong> Visualisasi data yang canggih untuk pemahaman yang lebih baik
+                    </li>
+                </ul>
+
+                <div class="highlight-box">
+                    <h4>Kesimpulan</h4>
+                    <p>
+                        Decision Support System adalah tools yang powerful untuk membantu manajer dan pengambil 
+                        keputusan dalam menangani masalah kompleks dan semi-terstruktur. Dengan mengkombinasikan 
+                        data, model analitis, dan interface yang user-friendly, DSS memungkinkan eksplorasi berbagai 
+                        alternatif dan skenario untuk membuat keputusan yang lebih informed. Perkembangan teknologi 
+                        seperti AI, machine learning, dan big data analytics terus meningkatkan kemampuan DSS dalam 
+                        mendukung pengambilan keputusan yang lebih cepat dan akurat.
+                    </p>
+                </div>
+            </div>
+
+            <div class="page-navigation">
+                <a href="pertemuan5.html" class="nav-button nav-button-prev">Pertemuan 5</a>
+                <a href="pertemuan7.html" class="nav-button nav-button-next">Pertemuan 7</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p><strong>Sistem Informasi Manajemen</strong></p>
+        <p>Pertemuan 6 - Sistem Pendukung Keputusan</p>
+    </footer>
+
+    <script src="./js/main.js"></script>
+    <script src="./js/navigation.js"></script>
+    <script src="./js/content-loader.js"></script>
+</body>
+
+</html>

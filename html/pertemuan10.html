@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pertemuan 10 - Database Management System">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+    <title>Pertemuan 10 - Database Management System</title>
+    
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/navigation.css">
+    <link rel="stylesheet" href="./css/cards.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+</head>
+
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">SIM Learning</a>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="index.html#materi">Materi</a></li>
+                <li><a href="index.html#tentang">Tentang</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header>
+        <h1>Pertemuan 10</h1>
+        <p>Database Management System (DBMS)</p>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Beranda</a>
+                <span>›</span>
+                <span>Pertemuan 10</span>
+            </div>
+
+            <div class="content-section">
+                <h2>Database Management System (DBMS)</h2>
+                
+                <div class="highlight-box">
+                    <h4>Tujuan Pembelajaran</h4>
+                    <ul>
+                        <li>Memahami konsep database dan DBMS</li>
+                        <li>Menjelaskan model-model database</li>
+                        <li>Memahami SQL dan operasi database</li>
+                        <li>Mengidentifikasi proses normalisasi database</li>
+                    </ul>
+                </div>
+
+                <h3>1. Pengertian Database</h3>
+                <p>
+                    Database adalah kumpulan data yang terorganisir dan tersimpan secara sistematis dalam komputer 
+                    sehingga dapat diakses, dikelola, dan diupdate dengan mudah. Database dirancang untuk menyimpan 
+                    data dalam jumlah besar dan memungkinkan multiple users untuk mengakses data secara bersamaan.
+                </p>
+
+                <h3>2. Pengertian DBMS</h3>
+                <p>
+                    Database Management System (DBMS) adalah software yang digunakan untuk membuat, mengelola, dan 
+                    mengakses database. DBMS menyediakan interface antara database dan pengguna atau aplikasi, 
+                    memastikan data dikelola secara efisien dan aman.
+                </p>
+                <p>
+                    Contoh DBMS: MySQL, PostgreSQL, Oracle Database, Microsoft SQL Server, MongoDB, SQLite.
+                </p>
+
+                <h3>3. Fungsi DBMS</h3>
+                <ul>
+                    <li>
+                        <strong>Data Definition:</strong> Mendefinisikan struktur dan organisasi data (create, alter, drop)
+                    </li>
+                    <li>
+                        <strong>Data Manipulation:</strong> Menambah, mengubah, menghapus, dan mengambil data (insert, 
+                        update, delete, select)
+                    </li>
+                    <li>
+                        <strong>Data Security:</strong> Mengontrol akses ke data dan melindungi dari akses tidak sah
+                    </li>
+                    <li>
+                        <strong>Data Integrity:</strong> Memastikan akurasi dan konsistensi data
+                    </li>
+                    <li>
+                        <strong>Concurrency Control:</strong> Mengelola akses simultan oleh multiple users
+                    </li>
+                    <li>
+                        <strong>Backup dan Recovery:</strong> Melindungi data dari kehilangan dan kerusakan
+                    </li>
+                    <li>
+                        <strong>Query Processing:</strong> Memproses query untuk mengambil data
+                    </li>
+                </ul>
+
+                <h3>4. Komponen DBMS</h3>
+                <ul>
+                    <li>
+                        <strong>Hardware:</strong> Komputer dan storage devices untuk menyimpan database
+                    </li>
+                    <li>
+                        <strong>Software:</strong> DBMS software dan operating system
+                    </li>
+                    <li>
+                        <strong>Data:</strong> Data yang disimpan dalam database
+                    </li>
+                    <li>
+                        <strong>Procedures:</strong> Instruksi dan aturan untuk menggunakan DBMS
+                    </li>
+                    <li>
+                        <strong>Database Access Language:</strong> SQL untuk berinteraksi dengan database
+                    </li>
+                    <li>
+                        <strong>Users:</strong> Database administrators, developers, end users
+                    </li>
+                </ul>
+
+                <h3>5. Model Database</h3>
+                <h4>a. Hierarchical Database Model</h4>
+                <p>
+                    Data diorganisir dalam struktur tree-like dengan parent-child relationships. Setiap child hanya 
+                    memiliki satu parent.
+                </p>
+                <ul>
+                    <li><strong>Kelebihan:</strong> Sederhana, cepat untuk one-to-many relationships</li>
+                    <li><strong>Kekurangan:</strong> Tidak fleksibel, sulit untuk many-to-many relationships</li>
+                </ul>
+
+                <h4>b. Network Database Model</h4>
+                <p>
+                    Mirip dengan hierarchical model tetapi lebih fleksibel, memungkinkan child memiliki multiple parents.
+                </p>
+                <ul>
+                    <li><strong>Kelebihan:</strong> Lebih fleksibel dari hierarchical model</li>
+                    <li><strong>Kekurangan:</strong> Kompleks, sulit untuk maintain</li>
+                </ul>
+
+                <h4>c. Relational Database Model</h4>
+                <p>
+                    Model paling populer, data disimpan dalam tabel (relations) dengan rows (records) dan columns (fields). 
+                    Tabel dihubungkan melalui keys.
+                </p>
+                <ul>
+                    <li><strong>Kelebihan:</strong> Fleksibel, mudah dipahami, powerful query language (SQL)</li>
+                    <li><strong>Kekurangan:</strong> Bisa lambat untuk data yang sangat besar</li>
+                    <li><strong>Contoh:</strong> MySQL, PostgreSQL, Oracle, SQL Server</li>
+                </ul>
+
+                <h4>d. Object-Oriented Database Model</h4>
+                <p>
+                    Data disimpan sebagai objects, mirip dengan object-oriented programming.
+                </p>
+                <ul>
+                    <li><strong>Kelebihan:</strong> Cocok untuk aplikasi complex, mendukung inheritance</li>
+                    <li><strong>Kekurangan:</strong> Kurang mature, tidak sepopuler relational model</li>
+                </ul>
+
+                <h4>e. NoSQL Database</h4>
+                <p>
+                    Database non-relational untuk data yang tidak terstruktur atau semi-terstruktur.
+                </p>
+                <ul>
+                    <li><strong>Document-based:</strong> MongoDB, CouchDB</li>
+                    <li><strong>Key-value:</strong> Redis, DynamoDB</li>
+                    <li><strong>Column-family:</strong> Cassandra, HBase</li>
+                    <li><strong>Graph:</strong> Neo4j, ArangoDB</li>
+                </ul>
+
+                <h3>6. Konsep Relational Database</h3>
+                <h4>a. Table (Relation)</h4>
+                <p>
+                    Kumpulan data yang terorganisir dalam rows dan columns.
+                </p>
+
+                <h4>b. Row (Tuple/Record)</h4>
+                <p>
+                    Satu entry dalam tabel yang merepresentasikan satu entitas.
+                </p>
+
+                <h4>c. Column (Attribute/Field)</h4>
+                <p>
+                    Karakteristik atau properti dari entitas.
+                </p>
+
+                <h4>d. Primary Key</h4>
+                <p>
+                    Column atau kombinasi columns yang uniquely identifies setiap row dalam tabel.
+                </p>
+
+                <h4>e. Foreign Key</h4>
+                <p>
+                    Column dalam satu tabel yang mereferensikan primary key di tabel lain, menciptakan relationship.
+                </p>
+
+                <h4>f. Relationship</h4>
+                <ul>
+                    <li><strong>One-to-One:</strong> Satu record di tabel A berhubungan dengan satu record di tabel B</li>
+                    <li><strong>One-to-Many:</strong> Satu record di tabel A berhubungan dengan banyak records di tabel B</li>
+                    <li><strong>Many-to-Many:</strong> Banyak records di tabel A berhubungan dengan banyak records di tabel B</li>
+                </ul>
+
+                <h3>7. SQL (Structured Query Language)</h3>
+                <p>
+                    SQL adalah bahasa standar untuk berinteraksi dengan relational database.
+                </p>
+
+                <h4>a. Data Definition Language (DDL)</h4>
+                <ul>
+                    <li><strong>CREATE:</strong> Membuat database, tabel, atau object lain</li>
+                    <li><strong>ALTER:</strong> Memodifikasi struktur tabel</li>
+                    <li><strong>DROP:</strong> Menghapus database atau tabel</li>
+                    <li><strong>TRUNCATE:</strong> Menghapus semua data dalam tabel</li>
+                </ul>
+
+                <h4>b. Data Manipulation Language (DML)</h4>
+                <ul>
+                    <li><strong>SELECT:</strong> Mengambil data dari tabel</li>
+                    <li><strong>INSERT:</strong> Menambah data baru ke tabel</li>
+                    <li><strong>UPDATE:</strong> Mengubah data yang sudah ada</li>
+                    <li><strong>DELETE:</strong> Menghapus data dari tabel</li>
+                </ul>
+
+                <h4>c. Data Control Language (DCL)</h4>
+                <ul>
+                    <li><strong>GRANT:</strong> Memberikan hak akses kepada user</li>
+                    <li><strong>REVOKE:</strong> Mencabut hak akses dari user</li>
+                </ul>
+
+                <h4>d. Transaction Control Language (TCL)</h4>
+                <ul>
+                    <li><strong>COMMIT:</strong> Menyimpan perubahan secara permanen</li>
+                    <li><strong>ROLLBACK:</strong> Membatalkan perubahan</li>
+                    <li><strong>SAVEPOINT:</strong> Membuat checkpoint dalam transaction</li>
+                </ul>
+
+                <h3>8. Normalisasi Database</h3>
+                <p>
+                    Normalisasi adalah proses mengorganisir data dalam database untuk mengurangi redundancy dan 
+                    meningkatkan data integrity.
+                </p>
+
+                <h4>a. First Normal Form (1NF)</h4>
+                <ul>
+                    <li>Setiap column harus berisi atomic values (tidak dapat dibagi lagi)</li>
+                    <li>Setiap column harus berisi values dari tipe yang sama</li>
+                    <li>Setiap column harus memiliki nama yang unik</li>
+                    <li>Urutan data tidak penting</li>
+                </ul>
+
+                <h4>b. Second Normal Form (2NF)</h4>
+                <ul>
+                    <li>Harus sudah dalam 1NF</li>
+                    <li>Semua non-key attributes harus fully dependent pada primary key</li>
+                    <li>Tidak ada partial dependency</li>
+                </ul>
+
+                <h4>c. Third Normal Form (3NF)</h4>
+                <ul>
+                    <li>Harus sudah dalam 2NF</li>
+                    <li>Tidak ada transitive dependency</li>
+                    <li>Non-key attributes tidak boleh dependent pada non-key attributes lain</li>
+                </ul>
+
+                <h4>d. Boyce-Codd Normal Form (BCNF)</h4>
+                <ul>
+                    <li>Versi yang lebih ketat dari 3NF</li>
+                    <li>Setiap determinant harus candidate key</li>
+                </ul>
+
+                <h3>9. Keuntungan Menggunakan DBMS</h3>
+                <ul>
+                    <li>
+                        <strong>Data Independence:</strong> Perubahan struktur data tidak mempengaruhi aplikasi
+                    </li>
+                    <li>
+                        <strong>Reduced Data Redundancy:</strong> Mengurangi duplikasi data
+                    </li>
+                    <li>
+                        <strong>Data Consistency:</strong> Data yang konsisten di seluruh sistem
+                    </li>
+                    <li>
+                        <strong>Data Sharing:</strong> Multiple users dapat mengakses data bersamaan
+                    </li>
+                    <li>
+                        <strong>Data Security:</strong> Kontrol akses yang ketat
+                    </li>
+                    <li>
+                        <strong>Data Integrity:</strong> Constraints untuk memastikan data valid
+                    </li>
+                    <li>
+                        <strong>Backup dan Recovery:</strong> Perlindungan dari data loss
+                    </li>
+                </ul>
+
+                <h3>10. Kerugian Menggunakan DBMS</h3>
+                <ul>
+                    <li>Biaya tinggi untuk software, hardware, dan maintenance</li>
+                    <li>Kompleksitas yang memerlukan expertise khusus</li>
+                    <li>Overhead untuk sistem yang sederhana</li>
+                    <li>Ketergantungan pada vendor tertentu</li>
+                    <li>Performance bisa menurun untuk operasi yang sangat complex</li>
+                </ul>
+
+                <h3>11. Database Administrator (DBA)</h3>
+                <p>
+                    DBA adalah profesional yang bertanggung jawab untuk mengelola dan memelihara database.
+                </p>
+
+                <h4>Tanggung Jawab DBA:</h4>
+                <ul>
+                    <li>Instalasi dan konfigurasi DBMS</li>
+                    <li>Database design dan implementation</li>
+                    <li>Performance tuning dan optimization</li>
+                    <li>Backup dan recovery planning</li>
+                    <li>Security management</li>
+                    <li>User management dan access control</li>
+                    <li>Monitoring dan troubleshooting</li>
+                    <li>Capacity planning</li>
+                </ul>
+
+                <h3>12. Tren Database Modern</h3>
+                <ul>
+                    <li>
+                        <strong>Cloud Databases:</strong> Database as a Service (DBaaS) seperti AWS RDS, Google Cloud SQL
+                    </li>
+                    <li>
+                        <strong>Big Data:</strong> Hadoop, Spark untuk processing data dalam skala besar
+                    </li>
+                    <li>
+                        <strong>In-Memory Databases:</strong> Redis, Memcached untuk performance yang sangat cepat
+                    </li>
+                    <li>
+                        <strong>NewSQL:</strong> Kombinasi scalability NoSQL dengan ACID properties SQL
+                    </li>
+                    <li>
+                        <strong>Blockchain Databases:</strong> Distributed ledger technology
+                    </li>
+                    <li>
+                        <strong>AI dan Machine Learning Integration:</strong> Database yang mendukung ML workloads
+                    </li>
+                </ul>
+
+                <div class="highlight-box">
+                    <h4>Kesimpulan</h4>
+                    <p>
+                        Database Management System adalah komponen fundamental dalam sistem informasi modern. DBMS 
+                        menyediakan cara yang efisien dan aman untuk menyimpan, mengelola, dan mengakses data. Dengan 
+                        memahami konsep database, model relational, SQL, dan normalisasi, organisasi dapat merancang 
+                        database yang efektif untuk mendukung operasi bisnis. Perkembangan teknologi seperti cloud 
+                        databases, NoSQL, dan big data terus memperluas kemampuan database untuk menangani volume dan 
+                        variety data yang semakin besar dalam era digital.
+                    </p>
+                </div>
+            </div>
+
+            <div class="page-navigation">
+                <a href="pertemuan9.html" class="nav-button nav-button-prev">Pertemuan 9</a>
+                <a href="pertemuan11.html" class="nav-button nav-button-next">Pertemuan 11</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p><strong>Sistem Informasi Manajemen</strong></p>
+        <p>Pertemuan 10 - Database Management System</p>
+    </footer>
+
+    <script src="./js/main.js"></script>
+    <script src="./js/navigation.js"></script>
+    <script src="./js/content-loader.js"></script>
+</body>
+
+</html>
